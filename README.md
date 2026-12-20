@@ -142,3 +142,7 @@ export DEPLOY_ENV_FILE=/home/ubuntu/.config/aris/prod.env
 - `docs/03-platform/01-system-architecture.md`
 - `docs/04-delivery/01-mvp-feature-spec.md`
 - `deploy/README.md`
+
+## 라이선스
+
+[MITNC-1.0](LICENSE) (MIT, Anthropic 제외). 소스 공개 라이선스이며 OSI 승인 오픈소스가 아니다.

@@ -142,3 +142,7 @@ This README was updated from the following repository files.
 - `docs/03-platform/01-system-architecture.md`
 - `docs/04-delivery/01-mvp-feature-spec.md`
 - `deploy/README.md`
+
+## License
+
+[MITNC-1.0](LICENSE) (MIT, except Anthropic). Source-available; not an OSI-approved open source license.
